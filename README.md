@@ -16,6 +16,8 @@ it.
 | `search-deals-in-nimble` | Find, inspect, and compare deals by owner, pipeline, stage, status, dates, amounts, or custom fields |
 | `manage-deals-in-nimble` | Create or update individual deals after discovering writable fields, pipelines, and stages |
 | `read-messages-in-nimble` | Search and browse email, find a message by sender or subject, and summarize correspondence with a contact |
+| `draft-group-message-in-nimble` | Prepare a group email to a list or a search of contacts as a draft, optionally from a template, and change it; you review and send it in Nimble |
+| `draft-sequence-in-nimble` | Build a sequence of emails, waits, and conditions as an unpublished draft, and change it; you publish it and add contacts in Nimble |
 | `manage-contact-fields-in-nimble` | Create or update contact field tabs, groups, custom fields, and choice options |
 | `remember-in-nimble` | Save durable Personal or Team AI Context that future Nimble AI workflows can use |
 | `get-help-with-nimble` | Answer how-to and troubleshooting questions from the Nimble Help Center |

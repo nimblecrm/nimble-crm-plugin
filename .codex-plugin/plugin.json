@@ -1,7 +1,7 @@
 {
   "name": "app-6aa8ff894734819180ba596d23f28f05",
-  "version": "1.1.0",
-  "description": "Connect ChatGPT to your Nimble CRM account to handle the record-keeping that piles up and gets skipped. Tell ChatGPT what happened and it searches and updates contacts with duplicate checks and reviewed merges, logs notes, tags contacts, manages deals, tasks, calls, events, and Stay in Touch reminders, and keeps custom contact fields organized. It can also review contact and deal timelines, read email threads synced to Nimble, show sequence history, and answer product questions from the Nimble Help Center. Everything runs within the authenticated user's existing Nimble permissions.",
+  "version": "1.4.0",
+  "description": "Connect ChatGPT to your Nimble CRM account to handle the record-keeping that piles up and gets skipped. Tell ChatGPT what happened and it searches and updates contacts with duplicate checks and reviewed merges, logs notes, tags contacts, manages deals, tasks, calls, events, and Stay in Touch reminders, and keeps custom contact fields organized. It can also review contact and deal timelines, read email threads synced to Nimble, prepare group message and sequence drafts for review, show sequence history, and answer product questions from the Nimble Help Center. Everything runs within the authenticated user's existing Nimble permissions.",
   "author": {
     "name": "Nimble Inc"
   },
@@ -17,7 +17,7 @@
     ],
     "developerName": "Nimble Inc",
     "displayName": "Nimble CRM",
-    "longDescription": "Connect ChatGPT to your Nimble CRM account to handle the record-keeping that piles up and gets skipped. Tell ChatGPT what happened and it searches and updates contacts with duplicate checks and reviewed merges, logs notes, tags contacts, manages deals, tasks, calls, events, and Stay in Touch reminders, and keeps custom contact fields organized. It can also review contact and deal timelines, read email threads synced to Nimble, show sequence history, and answer product questions from the Nimble Help Center. Everything runs within the authenticated user's existing Nimble permissions.",
+    "longDescription": "Connect ChatGPT to your Nimble CRM account to handle the record-keeping that piles up and gets skipped. Tell ChatGPT what happened and it searches and updates contacts with duplicate checks and reviewed merges, logs notes, tags contacts, manages deals, tasks, calls, events, and Stay in Touch reminders, and keeps custom contact fields organized. It can also review contact and deal timelines, read email threads synced to Nimble, prepare group message and sequence drafts for review, show sequence history, and answer product questions from the Nimble Help Center. Everything runs within the authenticated user's existing Nimble permissions.",
     "privacyPolicyURL": "https://www.nimble.com/company/privacy/",
     "shortDescription": "Handles the CRM busywork",
     "supportURL": "https://support.nimble.com/en/",
@@ -76,10 +76,11 @@
               "prompt": "Show me my open opportunities in Salesforce."
             }
           ]
-        }
+        },
+        "demo_recording_url": "https://monosnap.ai/file/zh6ZfGFsxlItPHpK5ItpLExXxAF22g"
       },
       "publication": {
-        "release_notes": "Expanded Nimble CRM coverage: update, merge, and remove contacts; manage custom contact fields, saved searches, tags, and Stay in Touch reminders; manage deals, tasks, calls, and events; read contact and deal timelines, email threads synced to Nimble, and sequence history; search the Nimble Help Center; and save account-level AI Context. Adds skills that log a meeting from a transcript or recap after one confirmation, brief the user before a meeting, find and save contacts, manage deals and contact fields, read messages, keep AI Context, and answer Help Center questions."
+        "release_notes": "Lets the assistant delete group message drafts and sequences that were never published, after the user confirms. Email Marketing drafts and sequences now need an unsubscribe link, and the assistant tells the user what to set in Nimble before such a draft can be sent."
       }
     }
   }
